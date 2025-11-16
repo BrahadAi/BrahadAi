@@ -1,4 +1,5 @@
 BrahadAi NextGen Solutions Pvt. Ltd.
+#StartUp #ai-startup
 
 BrahadAi NextGen Solutions Pvt. Ltd. is a woman-founded deep-tech enterprise building impactful solutions through Artificial Intelligence (AI), Advanced Analytics, and the Internet of Things (IoT).
 We focus on sustainability, rural empowerment, and scalable digital innovation that bridges the technology gap between urban and rural ecosystems.
